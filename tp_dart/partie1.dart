@@ -37,7 +37,7 @@
   print("Prix : $prix € soit $prixFcfa FCFA");
  }*/
 
-// Exercice 1.5 : etiquette multilingue
+// Exercice 1.5 : etiquette multiligne
 void main() {
   var nomApp = "SunuMarket";
   var titre = "Fjallraven Backpack";
