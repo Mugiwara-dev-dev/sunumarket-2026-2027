@@ -66,9 +66,9 @@ final nouveautes = [
   ];
 
   final catalogueComplet = [
-    ...nouveautes, ...catalogue
+    ...nouveautes, ...catalogue // on utilise l'operateur spread ... pour ajouter les elements de la liste nouveautes et de la liste catalogue dans la liste catalogueComplet
   ];
-  for (var produit in catalogueComplet) {
+  for (var produit in catalogueComplet) {// on parcourt la liste catalogueComplet et on affiche les informations de chaque produit
     print("${produit["id"]}. ${produit["title"]} : ${produit["price"].toStringAsFixed(2)} € ");
   }
   print("la longueur est : ${catalogueComplet.length}");
