@@ -38,7 +38,7 @@
  }*/
 
 // Exercice 1.5 : etiquette multiligne
-void main() {
+/*void main() {
   var nomApp = "SunuMarket";
   var titre = "Fjallraven Backpack";
   var prix = 109.95;
@@ -52,4 +52,4 @@ void main() {
   ===================''';
   print(etiquette);
   
-}
+}*/
