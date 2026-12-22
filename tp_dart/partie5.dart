@@ -39,19 +39,19 @@ double reductionPromo(String code, double sousTotal) {
 }
 
 void main() {
-  // --- Exercice 5.1 : badge de chaque produit ---
+  // Exercice 5.1 : badge de chaque produit
   print('--- 5.1 Badges ---');
   for (final p in catalogue) {
     print('${p['title']} : ${badgePrix(p['price'])}');
   }
 
-  // --- Exercice 5.2 : test des frais de livraison ---
-  print('--- 5.2 Livraison ---');
+  // Exercice 5.2 : test des frais de livraison
+  print('==== 5.2 Livraison ====');
   print('Panier 30 € : ${fraisLivraison(30)} €');   // 5.0
   print('Panier 120 € : ${fraisLivraison(120)} €'); // 0.0
 
-  // --- Exercice 5.3 : les boucles ---
-  print('--- 5.3 Boucles ---');
+  // Exercice 5.3 : les boucles
+  print('====5.3 Boucles====');
 
   // for classique, numéroté à partir de 1 grâce à l'index
   for (int i = 0; i < catalogue.length; i++) {
@@ -75,8 +75,8 @@ void main() {
   }
   print('Rupture de stock'); // il reste 1, on ne peut plus en acheter 2
 
-  // --- Exercice 5.4 : codes promo ---
-  print('--- 5.4 Codes promo ---');
+  // Exercice 5.4 : codes promo
+  print('==== 5.4 Codes promo ====');
   print(reductionPromo('BIENVENUE', 100)); // 10.0
   print(reductionPromo('TABASKI', 100));   // 20.0
   print(reductionPromo('SUNU5', 100));     // 5.0
